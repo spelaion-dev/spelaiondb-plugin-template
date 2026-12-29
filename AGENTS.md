@@ -19,6 +19,8 @@ this one and adds what is particular to its engine.
   `tests/conformance.rs`: SpelaionDB's conformance set against this program, and `plugin.toml`
   checked against what the program says of itself.
 - `plugin.toml`: the protocol version, the engines and the lowest SpelaionDB of this plugin.
+- `.cargo/config.toml`: the Windows program carries the Visual C++ runtime inside, because a new
+  Windows does not have its DLLs. `tests/windows_runtime.rs` checks the built program.
 - In this repository only: `.github/workflows/plugin-ci.yml` and `plugin-release.yml`, the
   workflows every plugin calls. A change to them reaches every plugin: it needs an owner.
 
